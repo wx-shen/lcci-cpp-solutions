@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+
+import json
+import os
+import shlex
+import subprocess
+import sys
+from pathlib import Path
+
+
+STDCPP_INCLUDE = "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1"
+SKELETON_MARKER = "LCCI_SKELETON"
+
+
+def repo_root() -> Path:
+    return Path(__file__).resolve().parent
+
+
+def load_index() -> list[dict]:
+    index_path = repo_root() / "index.json"
+    if not index_path.exists():
+        print(f"index.json not found: {index_path}", file=sys.stderr)
+        sys.exit(4)
+    return json.loads(index_path.read_text(encoding="utf-8"))
+
+
+def infer_current_entry(entries: list[dict]) -> dict | None:
+    root = repo_root()
+    cwd = Path.cwd().resolve()
+    try:
+        rel = cwd.relative_to(root).as_posix()
+    except ValueError:
+        return None
+    for entry in entries:
+        if entry["folder"] == rel:
+            return entry
+    return None
+
+
+def resolve_entry(entries: list[dict], target: str | None) -> dict | None:
+    if target:
+        matches = [e for e in entries if e["id"] == target or e["folder"] == target]
+        if len(matches) == 1:
+            return matches[0]
+        return None
+    return infer_current_entry(entries)
+
+
+def shutil_which(name: str) -> str | None:
+    for path in os.environ.get("PATH", "").split(os.pathsep):
+        candidate = Path(path) / name
+        if candidate.exists() and os.access(candidate, os.X_OK):
+            return str(candidate)
+    return None
+
+
+def print_usage() -> int:
+    print("Usage:")
+    print("  ./lcci list")
+    print("  ./lcci run <id|folder>")
+    print("  ./lcci doc <id|folder>")
+    print("  在题目目录中也可执行 ./lcci run 或 ./lcci doc")
+    return 4
+
+
+def cmd_list(entries: list[dict]) -> int:
+    for entry in entries:
+        status = "DOC+ANSWER+REFERENCE" if entry.get("has_answer") else "DOC_ONLY"
+        print(f"{entry['id']}\t{entry['folder']}\t{status}")
+    return 0
+
+
+def cmd_doc(entries: list[dict], target: str | None) -> int:
+    entry = resolve_entry(entries, target)
+    if entry is None:
+        print("无法解析题目，请提供题号或进入具体题目目录。", file=sys.stderr)
+        return 4
+    doc_path = repo_root() / entry["folder"] / "explanation.md"
+    print(doc_path)
+    if os.environ.get("LCCI_DOC_DRY_RUN") == "1":
+        return 0
+    if not shutil_which("code"):
+        print("未找到 code 命令。", file=sys.stderr)
+        return 4
+    result = subprocess.run(["code", str(doc_path)])
+    return result.returncode
+
+
+def cmd_run(entries: list[dict], target: str | None) -> int:
+    entry = resolve_entry(entries, target)
+    if entry is None:
+        print("无法解析题目，请提供题号或进入具体题目目录。", file=sys.stderr)
+        return 4
+    if not entry.get("has_answer"):
+        print(f"{entry['id']} 仅有题解文档，暂无 C++ 题解。")
+        return 2
+
+    root = repo_root()
+    source = root / entry["folder"] / "answer.cpp"
+    source_text = source.read_text(encoding="utf-8")
+    out_dir = root / ".build" / entry["folder"] / "answer"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    binary = out_dir / "solution"
+
+    compile_cmd = [
+        "/usr/bin/clang++",
+        "-std=c++23",
+        "-isystem",
+        STDCPP_INCLUDE,
+        str(source),
+        "-o",
+        str(binary),
+    ]
+    print("$ " + " ".join(shlex.quote(arg) for arg in compile_cmd))
+    compile_result = subprocess.run(compile_cmd, capture_output=True, text=True)
+    if compile_result.stdout:
+        print(compile_result.stdout, end="")
+    if compile_result.stderr:
+        print(compile_result.stderr, end="", file=sys.stderr)
+    if compile_result.returncode != 0:
+        print("RESULT: COMPILE_ERROR")
+        return 3
+
+    print("$ " + shlex.quote(str(binary)))
+    run_result = subprocess.run([str(binary)], capture_output=True, text=True)
+    if run_result.stdout:
+        print(run_result.stdout, end="")
+    if run_result.stderr:
+        print(run_result.stderr, end="", file=sys.stderr)
+
+    expected = entry.get("expected_stdout", "")
+    actual = run_result.stdout
+    is_skeleton = SKELETON_MARKER in source_text
+
+    if not is_skeleton and actual.rstrip("\n") == expected.rstrip("\n"):
+        print("RESULT: PASS")
+        return 0
+
+    print("RESULT: FAIL")
+    if is_skeleton:
+        print("Note: answer.cpp is still the initial skeleton.")
+    print("Expected:")
+    print(expected, end="" if expected.endswith("\n") else "\n")
+    return 1
+
+
+def main(argv: list[str]) -> int:
+    if len(argv) < 2:
+        return print_usage()
+    command = argv[1]
+    target = argv[2] if len(argv) > 2 else None
+    entries = load_index()
+
+    if command == "list":
+        return cmd_list(entries)
+    if command == "doc":
+        return cmd_doc(entries, target)
+    if command == "run":
+        return cmd_run(entries, target)
+    return print_usage()
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv))

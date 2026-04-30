@@ -1,0 +1,69 @@
+# 面试题 08.09. 括号
+
+原题链接：[https://leetcode.cn/problems/bracket-lcci](https://leetcode.cn/problems/bracket-lcci)
+
+## 题目描述
+
+<p>括号。设计一种算法，打印n对括号的所有合法的（例如，开闭一一对应）组合。</p>
+
+<p>说明：解集不能包含重复的子集。</p>
+
+<p>例如，给出 n = 3，生成结果为：</p>
+
+<pre>
+[
+  "((()))",
+  "(()())",
+  "(())()",
+  "()(())",
+  "()()()"
+]
+</pre>
+
+## 解法
+
+### 方法一：DFS + 剪枝
+
+题目中 $n$ 的范围为 $[1, 8]$，因此我们直接通过“暴力搜索 + 剪枝”的方式快速解决本题。
+
+我们设计函数 `dfs(l, r, t)`，其中 $l$ 和 $r$ 分别表示左括号和右括号的数量，而 $t$ 表示当前的括号序列。那么我们可以得到如下的递归结构：
+
+- 如果 $l \gt n$ 或者 $r \gt n$ 或者 $l \lt r$，那么当前括号组合 $t$ 不合法，直接返回；
+- 如果 $l = n$ 且 $r = n$，那么当前括号组合 $t$ 合法，将其加入答案数组 `ans` 中，直接返回；
+- 我们可以选择添加一个左括号，递归执行 `dfs(l + 1, r, t + "(")`；
+- 我们也可以选择添加一个右括号，递归执行 `dfs(l, r + 1, t + ")")`。
+
+时间复杂度 $O(2^{n\times 2} \times n)$，空间复杂度 $O(n)$。
+
+## C++ 实现
+
+```cpp
+// Verified reference implementation.
+#include "../common/leetcode_env.hpp"
+
+class Solution {
+public:
+    vector<string> generateParenthesis(int n) {
+        vector<string> ans;
+        auto dfs = [&](this auto&& dfs, int l, int r, string t) {
+            if (l > n || r > n || l < r) return;
+            if (l == n && r == n) {
+                ans.push_back(t);
+                return;
+            }
+            dfs(l + 1, r, t + "(");
+            dfs(l, r + 1, t + ")");
+        };
+        dfs(0, 0, "");
+        return ans;
+    }
+};
+
+int main() {
+    Solution solver;
+    int n = 3;
+    auto result = solver.generateParenthesis(n);
+    lc::printLine(result);
+    return 0;
+}
+```

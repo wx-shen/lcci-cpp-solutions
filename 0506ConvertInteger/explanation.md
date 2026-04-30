@@ -1,0 +1,59 @@
+# 面试题 05.06. 整数转换
+
+原题链接：[https://leetcode.cn/problems/convert-integer-lcci](https://leetcode.cn/problems/convert-integer-lcci)
+
+## 题目描述
+
+<p>整数转换。编写一个函数，确定需要改变几个位才能将整数A转成整数B。</p>
+
+<p> <strong>示例1:</strong></p>
+
+<pre>
+<strong> 输入</strong>：A = 29 （或者0b11101）, B = 15（或者0b01111）
+<strong> 输出</strong>：2
+</pre>
+
+<p> <strong>示例2:</strong></p>
+
+<pre>
+<strong> 输入</strong>：A = 1，B = 2
+<strong> 输出</strong>：2
+</pre>
+
+<p> <strong>提示:</strong></p>
+
+<ol>
+<li>A，B范围在[-2147483648, 2147483647]之间</li>
+</ol>
+
+## 解法
+
+### 方法一：位运算
+
+我们将 A 和 B 进行异或运算，得到的结果的二进制表示中 $1$ 的个数即为需要改变的位数。
+
+时间复杂度 $O(\log n)$，其中 $n$ 为 A 和 B 的最大值。空间复杂度 $O(1)$。
+
+## C++ 实现
+
+```cpp
+// Verified reference implementation.
+#include "../common/leetcode_env.hpp"
+
+class Solution {
+public:
+    int convertInteger(int A, int B) {
+        unsigned int c = A ^ B;
+        return __builtin_popcount(c);
+    }
+};
+
+int main() {
+    Solution solver;
+    int A = 29;
+    int B = 15;
+    auto result = solver.convertInteger(A, B);
+    lc::printLine(result);
+    return 0;
+}
+```

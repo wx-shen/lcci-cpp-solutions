@@ -1,0 +1,36 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "macOS-clang-cpp23",
+      "compilerPath": "/usr/bin/clang++",
+      "intelliSenseMode": "macos-clang-arm64",
+      "cStandard": "c17",
+      "cppStandard": "c++23",
+      "includePath": [
+        "${workspaceFolder}",
+        "${workspaceFolder}/common",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1",
+        "/Library/Developer/CommandLineTools/usr/lib/clang/17/include",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+      ],
+      "browse": {
+        "path": [
+          "${workspaceFolder}",
+          "${workspaceFolder}/common",
+          "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1",
+          "/Library/Developer/CommandLineTools/usr/lib/clang/17/include",
+          "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include",
+          "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      },
+      "compilerArgs": [
+        "-std=c++23",
+        "-isystem",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1"
+      ]
+    }
+  ]
+}

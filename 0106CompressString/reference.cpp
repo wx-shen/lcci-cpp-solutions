@@ -1,0 +1,28 @@
+// Verified reference implementation.
+#include "../common/leetcode_env.hpp"
+
+class Solution {
+public:
+    string compressString(string S) {
+        int n = S.size();
+        string t;
+        for (int i = 0; i < n;) {
+            int j = i + 1;
+            while (j < n && S[j] == S[i]) {
+                ++j;
+            }
+            t += S[i];
+            t += to_string(j - i);
+            i = j;
+        }
+        return t.size() < n ? t : S;
+    }
+};
+
+int main() {
+    Solution solver;
+    string S = "aabcccccaaa";
+    auto result = solver.compressString(S);
+    lc::printLine(result);
+    return 0;
+}

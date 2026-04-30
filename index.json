@@ -1,0 +1,1086 @@
+[
+  {
+    "id": "01.01",
+    "folder": "0101IsUnique",
+    "title_cn": "面试题 01.01. 判定字符是否唯一",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "false\n"
+  },
+  {
+    "id": "01.02",
+    "folder": "0102CheckPermutation",
+    "title_cn": "面试题 01.02. 判定是否互为字符重排",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "true\n"
+  },
+  {
+    "id": "01.03",
+    "folder": "0103StringToURL",
+    "title_cn": "面试题 01.03. URL 化",
+    "has_doc": true,
+    "has_answer": false,
+    "has_reference": false,
+    "run_supported": false
+  },
+  {
+    "id": "01.04",
+    "folder": "0104PalindromePermutation",
+    "title_cn": "面试题 01.04. 回文排列",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "true\n"
+  },
+  {
+    "id": "01.05",
+    "folder": "0105OneAway",
+    "title_cn": "面试题 01.05. 一次编辑",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "true\n"
+  },
+  {
+    "id": "01.06",
+    "folder": "0106CompressString",
+    "title_cn": "面试题 01.06. 字符串压缩",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "\"a2b1c5a3\"\n"
+  },
+  {
+    "id": "01.07",
+    "folder": "0107RotateMatrix",
+    "title_cn": "面试题 01.07. 旋转矩阵",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[[7, 4, 1], [8, 5, 2], [9, 6, 3]]\n"
+  },
+  {
+    "id": "01.08",
+    "folder": "0108ZeroMatrix",
+    "title_cn": "面试题 01.08. 零矩阵",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[[1, 0, 1], [0, 0, 0], [1, 0, 1]]\n"
+  },
+  {
+    "id": "01.09",
+    "folder": "0109StringRotation",
+    "title_cn": "面试题 01.09. 字符串轮转",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "true\n"
+  },
+  {
+    "id": "02.01",
+    "folder": "0201RemoveDuplicateNode",
+    "title_cn": "面试题 02.01. 移除重复节点",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[1, 2, 3]\n"
+  },
+  {
+    "id": "02.02",
+    "folder": "0202KthNodeFromEndOfList",
+    "title_cn": "面试题 02.02. 返回倒数第 k 个节点",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "4\n"
+  },
+  {
+    "id": "02.03",
+    "folder": "0203DeleteMiddleNode",
+    "title_cn": "面试题 02.03. 删除中间节点",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[4, 1, 9]\n"
+  },
+  {
+    "id": "02.04",
+    "folder": "0204PartitionList",
+    "title_cn": "面试题 02.04. 分割链表",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[1, 2, 2, 4, 3, 5]\n"
+  },
+  {
+    "id": "02.05",
+    "folder": "0205SumLists",
+    "title_cn": "面试题 02.05. 链表求和",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[2, 1, 9]\n"
+  },
+  {
+    "id": "02.06",
+    "folder": "0206PalindromeLinkedList",
+    "title_cn": "面试题 02.06. 回文链表",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "true\n"
+  },
+  {
+    "id": "02.07",
+    "folder": "0207IntersectionOfTwoLinkedLists",
+    "title_cn": "面试题 02.07. 链表相交",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[8, 4, 5]\n"
+  },
+  {
+    "id": "02.08",
+    "folder": "0208LinkedListCycle",
+    "title_cn": "面试题 02.08. 环路检测",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "2\n"
+  },
+  {
+    "id": "03.01",
+    "folder": "0301ThreeInOne",
+    "title_cn": "面试题 03.01. 三合一",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "initial empty: true\npeek: 2\npop: 2\npop: 1\nempty after pops: true\n"
+  },
+  {
+    "id": "03.02",
+    "folder": "0302MinStack",
+    "title_cn": "面试题 03.02. 栈的最小值",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "getMin: -3\ntop: 0\ngetMin: -2\n"
+  },
+  {
+    "id": "03.03",
+    "folder": "0303StackOfPlates",
+    "title_cn": "面试题 03.03. 堆盘子",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "popAt(0): 2\npop: 3\npop: 1\n"
+  },
+  {
+    "id": "03.04",
+    "folder": "0304ImplementQueueUsingStacks",
+    "title_cn": "面试题 03.04. 化栈为队",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "peek: 1\npop: 1\nempty: false\n"
+  },
+  {
+    "id": "03.05",
+    "folder": "0305SortOfStacks",
+    "title_cn": "面试题 03.05. 栈排序",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "peek: 1\npeek: 3\nisEmpty: false\n"
+  },
+  {
+    "id": "03.06",
+    "folder": "0306AnimalShelter",
+    "title_cn": "面试题 03.06. 动物收容所",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "dequeueCat: [0, 0]\ndequeueDog: [2, 1]\ndequeueAny: [1, 0]\n"
+  },
+  {
+    "id": "04.01",
+    "folder": "0401RouteBetweenNodes",
+    "title_cn": "面试题 04.01. 节点间通路",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "true\n"
+  },
+  {
+    "id": "04.02",
+    "folder": "0402MinimumHeightTree",
+    "title_cn": "面试题 04.02. 最小高度树",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[0, -10, 5, null, -3, null, 9]\n"
+  },
+  {
+    "id": "04.03",
+    "folder": "0403ListOfDepth",
+    "title_cn": "面试题 04.03. 特定深度节点链表",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[[1], [2, 3], [4, 5, 7]]\n"
+  },
+  {
+    "id": "04.04",
+    "folder": "0404CheckBalance",
+    "title_cn": "面试题 04.04. 检查平衡性",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "true\n"
+  },
+  {
+    "id": "04.05",
+    "folder": "0405LegalBinarySearchTree",
+    "title_cn": "面试题 04.05. 合法二叉搜索树",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "true\n"
+  },
+  {
+    "id": "04.06",
+    "folder": "0406Successor",
+    "title_cn": "面试题 04.06. 后继者",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[2, 1, 3]\n"
+  },
+  {
+    "id": "04.08",
+    "folder": "0408FirstCommonAncestor",
+    "title_cn": "面试题 04.08. 首个共同祖先",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4]\n"
+  },
+  {
+    "id": "04.09",
+    "folder": "0409BSTSequences",
+    "title_cn": "面试题 04.09. 二叉搜索树序列",
+    "has_doc": true,
+    "has_answer": false,
+    "has_reference": false,
+    "run_supported": false
+  },
+  {
+    "id": "04.10",
+    "folder": "0410CheckSubTree",
+    "title_cn": "面试题 04.10. 检查子树",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "true\n"
+  },
+  {
+    "id": "04.12",
+    "folder": "0412PathsWithSum",
+    "title_cn": "面试题 04.12. 求和路径",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "3\n"
+  },
+  {
+    "id": "05.01",
+    "folder": "0501InsertIntoBits",
+    "title_cn": "面试题 05.01. 插入",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "1100\n"
+  },
+  {
+    "id": "05.02",
+    "folder": "0502BinaryNumberToString",
+    "title_cn": "面试题 05.02. 二进制数转字符串",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "\"0.101\"\n"
+  },
+  {
+    "id": "05.03",
+    "folder": "0503ReverseBits",
+    "title_cn": "面试题 05.03. 翻转数位",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "8\n"
+  },
+  {
+    "id": "05.04",
+    "folder": "0504ClosedNumber",
+    "title_cn": "面试题 05.04. 下一个数",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[4, 1]\n"
+  },
+  {
+    "id": "05.06",
+    "folder": "0506ConvertInteger",
+    "title_cn": "面试题 05.06. 整数转换",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "2\n"
+  },
+  {
+    "id": "05.07",
+    "folder": "0507Exchange",
+    "title_cn": "面试题 05.07. 配对交换",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "1\n"
+  },
+  {
+    "id": "05.08",
+    "folder": "0508DrawLine",
+    "title_cn": "面试题 05.08. 绘制直线",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[3, 0, 0]\n"
+  },
+  {
+    "id": "08.01",
+    "folder": "0801ThreeStepsProblem",
+    "title_cn": "面试题 08.01. 三步问题",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "13\n"
+  },
+  {
+    "id": "08.02",
+    "folder": "0802RobotInAGrid",
+    "title_cn": "面试题 08.02. 迷路的机器人",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[[0, 0], [1, 0], [2, 0], [2, 1], [2, 2]]\n"
+  },
+  {
+    "id": "08.03",
+    "folder": "0803MagicIndex",
+    "title_cn": "面试题 08.03. 魔术索引",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "0\n"
+  },
+  {
+    "id": "08.04",
+    "folder": "0804PowerSet",
+    "title_cn": "面试题 08.04. 幂集",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[[], [3], [2], [2, 3], [1], [1, 3], [1, 2], [1, 2, 3]]\n"
+  },
+  {
+    "id": "08.05",
+    "folder": "0805RecursiveMulitply",
+    "title_cn": "面试题 08.05. 递归乘法",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "12\n"
+  },
+  {
+    "id": "08.06",
+    "folder": "0806Hanota",
+    "title_cn": "面试题 08.06. 汉诺塔问题",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "A: []\nB: []\nC: [2, 1, 0]\n"
+  },
+  {
+    "id": "08.07",
+    "folder": "0807PermutationI",
+    "title_cn": "面试题 08.07. 无重复字符串的排列组合",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[\"abc\", \"acb\", \"bac\", \"bca\", \"cab\", \"cba\"]\n"
+  },
+  {
+    "id": "08.08",
+    "folder": "0808PermutationII",
+    "title_cn": "面试题 08.08. 有重复字符串的排列组合",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[\"aab\", \"aba\", \"baa\"]\n"
+  },
+  {
+    "id": "08.09",
+    "folder": "0809Bracket",
+    "title_cn": "面试题 08.09. 括号",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[\"((()))\", \"(()())\", \"(())()\", \"()(())\", \"()()()\"]\n"
+  },
+  {
+    "id": "08.10",
+    "folder": "0810ColorFill",
+    "title_cn": "面试题 08.10. 颜色填充",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[[2, 2, 2], [2, 2, 0], [2, 0, 1]]\n"
+  },
+  {
+    "id": "08.11",
+    "folder": "0811Coin",
+    "title_cn": "面试题 08.11. 硬币",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "4\n"
+  },
+  {
+    "id": "08.12",
+    "folder": "0812EightQueens",
+    "title_cn": "面试题 08.12. 八皇后",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[[\".Q..\", \"...Q\", \"Q...\", \"..Q.\"], [\"..Q.\", \"Q...\", \"...Q\", \".Q..\"]]\n"
+  },
+  {
+    "id": "08.13",
+    "folder": "0813PileBox",
+    "title_cn": "面试题 08.13. 堆箱子",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "9\n"
+  },
+  {
+    "id": "08.14",
+    "folder": "0814BooleanEvaluation",
+    "title_cn": "面试题 08.14. 布尔运算",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "2\n"
+  },
+  {
+    "id": "10.01",
+    "folder": "1001SortedMerge",
+    "title_cn": "面试题 10.01. 合并排序的数组",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[1, 2, 2, 3, 5, 6]\n"
+  },
+  {
+    "id": "10.02",
+    "folder": "1002GroupAnagrams",
+    "title_cn": "面试题 10.02. 变位词组",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[[\"bat\"], [\"tan\", \"nat\"], [\"eat\", \"tea\", \"ate\"]]\n"
+  },
+  {
+    "id": "10.03",
+    "folder": "1003SearchRotateArray",
+    "title_cn": "面试题 10.03. 搜索旋转数组",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "8\n"
+  },
+  {
+    "id": "10.05",
+    "folder": "1005SparseArraySearch",
+    "title_cn": "面试题 10.05. 稀疏数组搜索",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "4\n"
+  },
+  {
+    "id": "10.09",
+    "folder": "1009SortedMatrixSearch",
+    "title_cn": "面试题 10.09. 排序矩阵查找",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "true\n"
+  },
+  {
+    "id": "10.10",
+    "folder": "1010RankFromStream",
+    "title_cn": "面试题 10.10. 数字流的秩",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "rank(1): 1\nrank(3): 2\nrank(4): 4\n"
+  },
+  {
+    "id": "10.11",
+    "folder": "1011PeaksAndValleys",
+    "title_cn": "面试题 10.11. 峰与谷",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[2, 1, 3, 3, 5]\n"
+  },
+  {
+    "id": "16.01",
+    "folder": "1601SwapNumbers",
+    "title_cn": "面试题 16.01. 交换数字",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[2, 1]\n"
+  },
+  {
+    "id": "16.02",
+    "folder": "1602WordsFrequency",
+    "title_cn": "面试题 16.02. 单词频率",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "have: 2\napple: 1\nmissing: 0\n"
+  },
+  {
+    "id": "16.03",
+    "folder": "1603Intersection",
+    "title_cn": "面试题 16.03. 交点",
+    "has_doc": true,
+    "has_answer": false,
+    "has_reference": false,
+    "run_supported": false
+  },
+  {
+    "id": "16.04",
+    "folder": "1604TicTacToe",
+    "title_cn": "面试题 16.04. 井字游戏",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "\"X\"\n"
+  },
+  {
+    "id": "16.05",
+    "folder": "1605FactorialZeros",
+    "title_cn": "面试题 16.05. 阶乘尾数",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "6\n"
+  },
+  {
+    "id": "16.06",
+    "folder": "1606SmallestDifference",
+    "title_cn": "面试题 16.06. 最小差",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "3\n"
+  },
+  {
+    "id": "16.07",
+    "folder": "1607Maximum",
+    "title_cn": "面试题 16.07. 最大数值",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "2\n"
+  },
+  {
+    "id": "16.08",
+    "folder": "1608EnglishInt",
+    "title_cn": "面试题 16.08. 整数的英语表示",
+    "has_doc": true,
+    "has_answer": false,
+    "has_reference": false,
+    "run_supported": false
+  },
+  {
+    "id": "16.09",
+    "folder": "1609Operations",
+    "title_cn": "面试题 16.09. 运算",
+    "has_doc": true,
+    "has_answer": false,
+    "has_reference": false,
+    "run_supported": false
+  },
+  {
+    "id": "16.10",
+    "folder": "1610LivingPeople",
+    "title_cn": "面试题 16.10. 生存人数",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "1901\n"
+  },
+  {
+    "id": "16.11",
+    "folder": "1611DivingBoard",
+    "title_cn": "面试题 16.11. 跳水板",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[3, 4, 5, 6]\n"
+  },
+  {
+    "id": "16.13",
+    "folder": "1613BisectSquares",
+    "title_cn": "面试题 16.13. 平分正方形",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[-1, 0, 2, 0]\n"
+  },
+  {
+    "id": "16.14",
+    "folder": "1614BestLine",
+    "title_cn": "面试题 16.14. 最佳直线",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[0, 1]\n"
+  },
+  {
+    "id": "16.15",
+    "folder": "1615MasterMind",
+    "title_cn": "面试题 16.15. 珠玑妙算",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[1, 1]\n"
+  },
+  {
+    "id": "16.16",
+    "folder": "1616SubSort",
+    "title_cn": "面试题 16.16. 部分排序",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[3, 9]\n"
+  },
+  {
+    "id": "16.17",
+    "folder": "1617ContiguousSequence",
+    "title_cn": "面试题 16.17. 连续数列",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "6\n"
+  },
+  {
+    "id": "16.18",
+    "folder": "1618PatternMatching",
+    "title_cn": "面试题 16.18. 模式匹配",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "true\n"
+  },
+  {
+    "id": "16.19",
+    "folder": "1619PondSizes",
+    "title_cn": "面试题 16.19. 水域大小",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[1, 2, 4]\n"
+  },
+  {
+    "id": "16.20",
+    "folder": "1620T9",
+    "title_cn": "面试题 16.20. T9 键盘",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[\"tree\", \"used\"]\n"
+  },
+  {
+    "id": "16.21",
+    "folder": "1621SumSwap",
+    "title_cn": "面试题 16.21. 交换和",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[4, 6]\n"
+  },
+  {
+    "id": "16.22",
+    "folder": "1622LangtonsAnt",
+    "title_cn": "面试题 16.22. 兰顿蚂蚁",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[\"_U\", \"X_\", \"XX\"]\n"
+  },
+  {
+    "id": "16.24",
+    "folder": "1624PairsWithSum",
+    "title_cn": "面试题 16.24. 数对和",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[[6, 5], [6, 5]]\n"
+  },
+  {
+    "id": "16.25",
+    "folder": "1625LRUCache",
+    "title_cn": "面试题 16.25. LRU 缓存",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "get(1): 1\nget(2): -1\nget(1): -1\nget(3): 3\nget(4): 4\n"
+  },
+  {
+    "id": "16.26",
+    "folder": "1626Calculator",
+    "title_cn": "面试题 16.26. 计算器",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "7\n"
+  },
+  {
+    "id": "17.01",
+    "folder": "1701AddWithoutPlus",
+    "title_cn": "面试题 17.01. 不用加号的加法",
+    "has_doc": true,
+    "has_answer": false,
+    "has_reference": false,
+    "run_supported": false
+  },
+  {
+    "id": "17.04",
+    "folder": "1704MissingNumber",
+    "title_cn": "面试题 17.04. 消失的数字",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "2\n"
+  },
+  {
+    "id": "17.05",
+    "folder": "1705FindLongestSubarray",
+    "title_cn": "面试题 17.05. 字母与数字",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[\"A\", \"1\", \"B\", \"C\", \"2\", \"3\", \"4\", \"C\"]\n"
+  },
+  {
+    "id": "17.06",
+    "folder": "1706NumberOf2sInRange",
+    "title_cn": "面试题 17.06. 2 出现的次数",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "9\n"
+  },
+  {
+    "id": "17.07",
+    "folder": "1707BabyNames",
+    "title_cn": "面试题 17.07. 婴儿名字",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[\"Chris(36)\", \"John(27)\"]\n"
+  },
+  {
+    "id": "17.08",
+    "folder": "1708CircusTower",
+    "title_cn": "面试题 17.08. 马戏团人塔",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "6\n"
+  },
+  {
+    "id": "17.09",
+    "folder": "1709GetKthMagicNumber",
+    "title_cn": "面试题 17.09. 第 k 个数",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "9\n"
+  },
+  {
+    "id": "17.10",
+    "folder": "1710FindMajorityElement",
+    "title_cn": "面试题 17.10. 主要元素",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "5\n"
+  },
+  {
+    "id": "17.11",
+    "folder": "1711FindClosest",
+    "title_cn": "面试题 17.11. 单词距离",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "1\n"
+  },
+  {
+    "id": "17.12",
+    "folder": "1712BiNode",
+    "title_cn": "面试题 17.12. BiNode",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[1, 2, 3, 4, 5]\n"
+  },
+  {
+    "id": "17.13",
+    "folder": "1713ReSpace",
+    "title_cn": "面试题 17.13. 恢复空格",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "7\n"
+  },
+  {
+    "id": "17.14",
+    "folder": "1714SmallestK",
+    "title_cn": "面试题 17.14. 最小 K 个数",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[1, 2, 3, 4]\n"
+  },
+  {
+    "id": "17.15",
+    "folder": "1715LongestWord",
+    "title_cn": "面试题 17.15. 最长单词",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "\"dogwalker\"\n"
+  },
+  {
+    "id": "17.16",
+    "folder": "1716TheMasseuse",
+    "title_cn": "面试题 17.16. 按摩师",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "12\n"
+  },
+  {
+    "id": "17.17",
+    "folder": "1717MultiSearch",
+    "title_cn": "面试题 17.17. 多次搜索",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[[1, 4], [8], [], [3], [1, 4, 7, 10], [5]]\n"
+  },
+  {
+    "id": "17.18",
+    "folder": "1718ShortestSupersequence",
+    "title_cn": "面试题 17.18. 最短超串",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[7, 10]\n"
+  },
+  {
+    "id": "17.19",
+    "folder": "1719MissingTwo",
+    "title_cn": "面试题 17.19. 消失的两个数字",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[3, 2]\n"
+  },
+  {
+    "id": "17.20",
+    "folder": "1720ContinuousMedian",
+    "title_cn": "面试题 17.20. 连续中值",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "median: 1.5\nmedian: 2\n"
+  },
+  {
+    "id": "17.21",
+    "folder": "1721VolumeOfHistogram",
+    "title_cn": "面试题 17.21. 直方图的水量",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "6\n"
+  },
+  {
+    "id": "17.22",
+    "folder": "1722WordTransformer",
+    "title_cn": "面试题 17.22. 单词转换",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[\"hit\", \"hot\", \"dot\", \"dog\", \"log\", \"cog\"]\n"
+  },
+  {
+    "id": "17.23",
+    "folder": "1723MaxBlackSquare",
+    "title_cn": "面试题 17.23. 最大黑方阵",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[1, 0, 2]\n"
+  },
+  {
+    "id": "17.24",
+    "folder": "1724MaxSubmatrix",
+    "title_cn": "面试题 17.24. 最大子矩阵",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[0, 1, 0, 1]\n"
+  },
+  {
+    "id": "17.25",
+    "folder": "1725WordRectangle",
+    "title_cn": "面试题 17.25. 单词矩阵",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[\"trh\", \"hea\", \"iar\", \"sld\"]\n"
+  },
+  {
+    "id": "17.26",
+    "folder": "1726SparseSimilarity",
+    "title_cn": "面试题 17.26. 稀疏相似度",
+    "has_doc": true,
+    "has_answer": true,
+    "has_reference": true,
+    "run_supported": true,
+    "expected_stdout": "[\"0,1: 0.2500\", \"0,2: 0.1000\", \"2,3: 0.1429\"]\n"
+  }
+]

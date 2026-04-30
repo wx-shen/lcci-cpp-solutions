@@ -1,0 +1,32 @@
+// Verified reference implementation.
+#include "../common/leetcode_env.hpp"
+
+class Solution {
+public:
+    vector<vector<int>> pathWithObstacles(vector<vector<int>>& obstacleGrid) {
+        int m = obstacleGrid.size();
+        int n = obstacleGrid[0].size();
+        vector<vector<int>> ans;
+        auto dfs = [&](this auto&& dfs, int i, int j) -> bool {
+            if (i >= m || j >= n || obstacleGrid[i][j] == 1) {
+                return false;
+            }
+            ans.push_back({i, j});
+            obstacleGrid[i][j] = 1;
+            if ((i == m - 1 && j == n - 1) || dfs(i + 1, j) || dfs(i, j + 1)) {
+                return true;
+            }
+            ans.pop_back();
+            return false;
+        };
+        return dfs(0, 0) ? ans : vector<vector<int>>();
+    }
+};
+
+int main() {
+    Solution solver;
+    vector<vector<int>> obstacleGrid = {{0, 0, 0}, {0, 1, 0}, {0, 0, 0}};
+    auto result = solver.pathWithObstacles(obstacleGrid);
+    lc::printLine(result);
+    return 0;
+}
